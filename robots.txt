@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /product-details.html
+
+Sitemap: https://location-store.pages.dev/sitemap.xml
